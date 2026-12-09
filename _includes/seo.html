@@ -128,15 +128,12 @@
   <meta property="og:url" content="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
 {% endif %}
 
-{% if site.og_image %}
-  <script type="application/ld+json">
-    {
-      "@context": "http://schema.org",
-      "@type": "Organization",
-      "url": {{ seo_url | jsonify }},
-      "logo": {{ site.og_image | prepend: "/images/" | prepend: base_path | jsonify }}
-    }
-  </script>
+{% if page.header.teaser contains "://" %}
+  <meta property="og:image" content="{{ page.header.teaser }}">
+{% elsif page.header.teaser %}
+  <meta property="og:image" content="{{ seo_url }}{{ page.header.teaser }}">
+{% elsif site.og_image %}
+  <meta property="og:image" content="{{ seo_url }}/images/{{ site.og_image }}">
 {% endif %}
 
 {% if page.header.image %}
