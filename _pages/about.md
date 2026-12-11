@@ -46,8 +46,8 @@ I worked at the [CATT Lab](https://www.cattlab.umd.edu/) for two years developin
 
 ## Recent Projects
 
-{% assign portfolio = site.portfolio | reverse %}
-{% for post in portfolio limit:3 %}
+{% assign projects = site.projects | reverse %}
+{% for post in projects limit:3 %}
   <div style="display:flex; align-items:center; gap:1em; margin-bottom:1em;">
     {% if post.header.teaser %}
       <img src="{{ post.header.teaser }}" alt="{{ post.title }}"
@@ -60,6 +60,6 @@ I worked at the [CATT Lab](https://www.cattlab.umd.edu/) for two years developin
   </div>
 {% endfor %}
 
-[See all projects →](/portfolio/)
+[See all projects →](/projects/)
 
 ---

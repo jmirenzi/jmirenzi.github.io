@@ -3,7 +3,9 @@ title: "Magic Frame"
 excerpt: "Portrait frame that can fill itself"
 header:
   teaser: /images/magic-frame/magic-frame.gif
-collection: portfolio
+collection: projects
+redirect_from:
+  - /portfolio/magic-frame/
 ---
 
 
