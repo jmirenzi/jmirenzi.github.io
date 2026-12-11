@@ -1,0 +1,71 @@
+# News items, NEWEST FIRST. The homepage shows the first 3; /news/ shows all.
+#
+# To add one, copy an entry to the top:
+#   date: any day in the month works (only month and year are displayed)
+#   text: Markdown on the indented line(s) below "text: >-", so links are
+#         [label](url). Keep the indent; colons and quotes are then safe.
+
+- date: 2026-09-01
+  text: >-
+    Gave a spotlight talk at the [BEMHAT workshop](https://sites.google.com/asu.edu/bemhat-iros26/)
+    at IROS 2026 on [second-order Theory-of-Mind in human-autonomy teams](/publication/2026-07-29-paper-tom2-arxiv).
+
+- date: 2026-09-01
+  text: >-
+    Paper "Drawing Outside the Lines: Modeling Robot Behavior to Drive Novelty and Creativity
+    in Co-Drawing Systems" accepted at the IROS 2026 Workshop on Creativity in Assembly.
+
+- date: 2026-05-01
+  text: >-
+    Paper on [securing autonomous cyber-physical systems](/publication/2026-05-18-paper-domain-knowledge-cps-security)
+    published at IEEE ROSE 2026.
+
+- date: 2026-03-01
+  text: >-
+    Won 2nd place at the AI Red-Teaming Hackathon hosted by [CMU CASI](https://cmuaisafety.com/)
+    and [Gray Swan AI](https://www.grayswan.ai/).
+
+- date: 2026-01-01
+  text: >-
+    Named Web Chair for [HRI 2027](https://humanrobotinteraction.org/2027/).
+
+- date: 2025-10-01
+  text: >-
+    Joined the [HARP Lab](https://harplab.github.io/harplab.deploy/) at CMU, advised by Dr. Henny Admoni.
+
+- date: 2025-10-01
+  text: >-
+    Paper on [self-supervised anomaly detection with temporal logic explanations](/publication/2025-10-13-paper-self-supervised-anomaly-detection)
+    published at GameSec 2025.
+
+- date: 2025-08-01
+  text: >-
+    Started the MS in Robotics at Carnegie Mellon University.
+
+- date: 2025-07-01
+  text: >-
+    Finished the [Magic Frame](/portfolio/magic-frame/), a portrait frame that draws by itself.
+
+- date: 2024-10-01
+  text: >-
+    Paper on [multimodal anomaly detection for autonomous CPS](/publication/2024-10-11-paper-multimodal-anomaly-detection)
+    published at GameSec 2024.
+
+- date: 2023-10-01
+  text: >-
+    Started as a Robotics Specialist at the [CATT Lab](https://www.cattlab.umd.edu/), University of Maryland.
+
+- date: 2023-05-01
+  text: >-
+    Graduated from the University of Maryland with a BS in Mechanical Engineering.
+
+- date: 2022-05-01
+  text: >-
+    Defended the [Team AutoCycle thesis](https://drum.lib.umd.edu/items/1c191f01-feee-4f4c-85e6-a5005459ecc3/full),
+    a four-year Gemstone Honors project building an autonomous bicycle
+    ([UMD Today story](https://today.umd.edu/a-self-riding-bike-a-student-team-has-good-reasons-why)).
+    The team was named Gemstone's Outstanding Team of the Year.
+
+- date: 2020-09-01
+  text: >-
+    Started as a Design Engineer at [Airgility](https://www.airgility.co), an aerial robotics startup.

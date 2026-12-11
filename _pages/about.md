@@ -21,6 +21,14 @@ I worked at the [CATT Lab](https://www.cattlab.umd.edu/) for two years developin
 <!-- I was a Design Engineer for [Airgility](https://www.airgility.co) three years  -->
 
 
+## News
+
+{% include news-list.html limit=3 %}
+
+[See all news →](/news/)
+
+---
+
 ## Recent Publications
 
 {% assign pubs = site.publications | reverse %}
