@@ -24,7 +24,7 @@ main:
   #   url: /year-archive/
 
   - title: "CV"
-    url: /files/Mirenzi-CV-Summer-2026.pdf
+    url: https://jmirenzi.github.io/CV/cv.pdf
 
   # - title: "CV"
   #   url: /cv-json/
